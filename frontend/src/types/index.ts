@@ -16,6 +16,8 @@ export interface Product {
   updated_at?: string;
   retailer?: Retailer;
   category?: Category;
+  current_price?: Price;
+  price_trend?: 'up' | 'down' | 'stable';
 }
 
 export interface ProductWithPrices extends Product {
